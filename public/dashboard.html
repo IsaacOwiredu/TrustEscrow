@@ -20,6 +20,17 @@
       Solana Devnet prototype. Test SOL only, with no real value.
     </div>
 
+    <div class="card stack" style="margin-top: 16px;">
+      <div class="row">
+        <div>
+          <strong>Wallet</strong>
+          <div id="wallet-status" class="muted">No wallet connected.</div>
+        </div>
+        <button class="btn" id="wallet-btn" type="button">Connect Phantom</button>
+      </div>
+      <div id="wallet-message" class="notice hidden"></div>
+    </div>
+
     <h1 class="page-title">Your escrows</h1>
     <p class="muted">Agreements where you are the buyer or the seller.</p>
 
@@ -28,6 +39,7 @@
   </div>
 
   <script src="js/api.js"></script>
+  <script src="js/wallet.js"></script>
   <script src="js/dashboard.js"></script>
 </body>
 </html>
