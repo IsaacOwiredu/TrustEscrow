@@ -29,6 +29,9 @@ app.get('/api/health', (req, res) => {
   });
 });
 
+// Registration and login routes.
+app.use('/api/auth', require('./routes/auth'));
+
 // If no route matched, answer with a clear 404 instead of hanging.
 app.use((req, res) => {
   res.status(404).json({ error: 'Route not found' });
@@ -43,6 +46,9 @@ app.use((err, req, res, next) => {
 // Connect to the database first, then start accepting visitors.
 async function start() {
   try {
+    if (!process.env.JWT_SECRET) {
+      throw new Error('JWT_SECRET is missing in .env');
+    }
     await connectDB();
     app.listen(PORT, () => {
       console.log(`TrustEscrow server running at http://localhost:${PORT}`);
