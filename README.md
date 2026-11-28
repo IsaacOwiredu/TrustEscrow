@@ -62,7 +62,7 @@ Anchor CLI
 Phantom browser wallet
 The versions used should be compatible with the project's installed dependencies and Anchor configuration.
 1. Clone the repository
-git clone https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME.git
+git clone https://github.com/IsaacOwiredu/TrustEscrow.git
 cd YOUR-REPOSITORY-NAME
 Replace the URL with the actual GitHub repository URL.
 2. Install backend dependencies
