@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New escrow | TrustEscrow</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="dashboard.html">Trust<span>Escrow</span></a>
+      <div class="nav-links">
+        <a href="dashboard.html">Back to dashboard</a>
+      </div>
+    </nav>
+
+    <div class="notice notice-warn">
+      Solana Devnet prototype. Test SOL only, with no real value.
+    </div>
+
+    <main class="card" style="max-width: 640px; margin: 16px auto;">
+      <h1 class="page-title" style="margin-top: 0;">Create an escrow agreement</h1>
+      <p class="muted">
+        This saves the agreement details. No money moves until the buyer funds it later.
+      </p>
+
+      <div id="message" class="notice hidden"></div>
+
+      <label for="title">Title</label>
+      <input id="title" type="text" maxlength="120" placeholder="e.g. Website design for my shop">
+
+      <label for="description">What is being delivered?</label>
+      <textarea id="description" rows="4" maxlength="2000"
+        placeholder="Describe the product or service clearly (at least 10 characters)"></textarea>
+
+      <label for="terms">Terms (optional)</label>
+      <textarea id="terms" rows="3" maxlength="2000"
+        placeholder="Any conditions, for example how delivery will be confirmed"></textarea>
+
+      <label for="seller">Seller's Solana wallet address</label>
+      <input id="seller" type="text" autocomplete="off" placeholder="The seller's public wallet address">
+
+      <label for="amount">Amount (Devnet test SOL)</label>
+      <input id="amount" type="number" min="0" step="0.001" placeholder="0.05">
+
+      <label for="deadline">Delivery deadline</label>
+      <input id="deadline" type="datetime-local">
+
+      <div class="form-actions">
+        <button class="btn" id="create-btn" type="button">Save agreement</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/create.js"></script>
+</body>
+</html>

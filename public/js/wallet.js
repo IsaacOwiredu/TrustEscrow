@@ -21,6 +21,23 @@ function showWalletMessage(text, kind) {
 function showConnected(address) {
   walletStatus.textContent = 'Connected: ' + address;
   walletBtn.textContent = 'Reconnect wallet';
+  showBalance(address);
+}
+
+// Reads the balance from Solana Devnet (read-only, no money moves).
+async function showBalance(address) {
+  const balanceEl = document.getElementById('wallet-balance');
+  try {
+    const connection = new solanaWeb3.Connection(
+      solanaWeb3.clusterApiUrl(CONFIG.NETWORK),
+      'confirmed'
+    );
+    const lamports = await connection.getBalance(new solanaWeb3.PublicKey(address));
+    balanceEl.textContent =
+      'Devnet balance: ' + (lamports / solanaWeb3.LAMPORTS_PER_SOL) + ' SOL (test SOL)';
+  } catch (err) {
+    balanceEl.textContent = 'Could not read the balance right now.';
+  }
 }
 
 async function connectWallet() {

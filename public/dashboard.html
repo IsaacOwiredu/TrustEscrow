@@ -25,21 +25,28 @@
         <div>
           <strong>Wallet</strong>
           <div id="wallet-status" class="muted">No wallet connected.</div>
+                    <div id="wallet-balance" class="muted"></div>
         </div>
         <button class="btn" id="wallet-btn" type="button">Connect Phantom</button>
       </div>
       <div id="wallet-message" class="notice hidden"></div>
     </div>
 
-    <h1 class="page-title">Your escrows</h1>
+      <div class="row">
+      <h1 class="page-title">Your escrows</h1>
+      <a class="btn" href="create.html">New escrow</a>
+    </div>
     <p class="muted">Agreements where you are the buyer or the seller.</p>
 
     <div id="message" class="notice hidden"></div>
     <div id="escrow-list" class="stack"></div>
   </div>
 
+      <script src="https://unpkg.com/@solana/web3.js@1.98.4/lib/index.iife.min.js"></script>
+  <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/wallet.js"></script>
+  <script src="js/chain.js"></script>
   <script src="js/dashboard.js"></script>
 </body>
 </html>
