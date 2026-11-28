@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in or register | TrustEscrow</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">Trust<span>Escrow</span></a>
+    </nav>
+
+    <main class="auth-wrap card">
+      <div class="tabs">
+        <button class="tab active" id="tab-login" type="button">Log in</button>
+        <button class="tab" id="tab-register" type="button">Register</button>
+      </div>
+
+      <div id="message" class="notice hidden"></div>
+
+      <div id="login-form">
+        <label for="login-email">Email</label>
+        <input id="login-email" type="email" autocomplete="email">
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password" autocomplete="current-password">
+        <div class="form-actions"><button class="btn" id="login-btn" type="button">Log in</button></div>
+      </div>
+
+      <div id="register-form" class="hidden">
+        <label for="reg-name">Full name</label>
+        <input id="reg-name" type="text" autocomplete="name">
+        <label for="reg-email">Email</label>
+        <input id="reg-email" type="email" autocomplete="email">
+        <label for="reg-password">Password (at least 8 characters)</label>
+        <input id="reg-password" type="password" autocomplete="new-password">
+        <div class="form-actions"><button class="btn" id="register-btn" type="button">Create account</button></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
