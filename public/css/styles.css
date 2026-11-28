@@ -104,3 +104,15 @@ input:focus, textarea:focus { outline: 2px solid var(--primary); border-color: t
 .tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 .form-actions { margin-top: var(--space-3); }
 .form-actions .btn { width: 100%; }
+/* Dashboard */
+.page-title { margin: var(--space-3) 0 var(--space-1); }
+.muted { color: var(--muted); }
+.stack { display: grid; gap: var(--space-2); }
+.row { display: flex; gap: var(--space-2); align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.escrow-item { display: grid; gap: 4px; }
+.escrow-item h3 { margin: 0; }
+.badge {
+  display: inline-block; padding: 2px 10px; border-radius: 999px;
+  font-size: 0.8rem; font-weight: 600;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--muted);
+}

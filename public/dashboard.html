@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | TrustEscrow</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="dashboard.html">Trust<span>Escrow</span></a>
+      <div class="nav-links">
+        <span id="who" class="muted"></span>
+        <button class="btn btn-outline" id="logout-btn" type="button">Log out</button>
+      </div>
+    </nav>
+
+    <div class="notice notice-warn">
+      Solana Devnet prototype. Test SOL only, with no real value.
+    </div>
+
+    <h1 class="page-title">Your escrows</h1>
+    <p class="muted">Agreements where you are the buyer or the seller.</p>
+
+    <div id="message" class="notice hidden"></div>
+    <div id="escrow-list" class="stack"></div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

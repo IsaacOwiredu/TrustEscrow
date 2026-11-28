@@ -24,8 +24,7 @@ function showMessage(text, kind) {
 
 function onSuccess(data) {
   API.saveSession(data.token, data.user);
-  showMessage('Signed in as ' + data.user.name + '.', 'ok');
-  // The dashboard page comes in the next step. For now we stay here.
+  window.location.href = 'dashboard.html';
 }
 
 async function submit(button, path, body) {
