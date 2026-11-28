@@ -155,3 +155,15 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Solana / Anchor build output and local test chain
+target/
+.anchor/
+test-ledger/
+
+# Wallet and keypair files: NEVER commit these
+*-keypair.json
+id.json
+wallet.json
+*.keypair
+*.pem
