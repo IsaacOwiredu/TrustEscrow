@@ -88,5 +88,23 @@ router.get('/me', requireAuth, async (req, res) => {
   }
   res.json({ user: publicUser(user) });
 });
-
+// PUT /api/auth/wallet  (save the wallet address shown in Phantom)
+router.put(
+  '/wallet',
+  requireAuth,
+  body('walletAddress').isString().trim().matches(/^[1-9A-HJ-NP-Za-km-z]{32,44}$/)
+    .withMessage('Not a valid Solana address'),
+  async (req, res) => {
+    if (!validationResult(req).isEmpty()) {
+      return res.status(400).json({ error: 'Not a valid Solana address' });
+    }
+    const user = await User.findByIdAndUpdate(
+      req.userId,
+      { walletAddress: req.body.walletAddress },
+      { new: true }
+    );
+    if (!user) return res.status(401).json({ error: 'Account not found' });
+    res.json({ user: publicUser(user) });
+  }
+);
 module.exports = router;

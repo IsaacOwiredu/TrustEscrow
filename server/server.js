@@ -31,6 +31,7 @@ app.get('/api/health', (req, res) => {
 
 // Registration and login routes.
 app.use('/api/auth', require('./routes/auth'));
+app.use('/api/escrows', require('./routes/escrows'));
 
 // If no route matched, answer with a clear 404 instead of hanging.
 app.use((req, res) => {
